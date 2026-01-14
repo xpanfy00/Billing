@@ -24,6 +24,7 @@ public class TelephoneBillCalculatorImpl implements TelephoneBillCalculator {
 
     @Override
     public BigDecimal calculate(String phoneLog) {
+
         List<Call> calls = parser.parse(phoneLog);
 
         String freeNumber = selectPromoNumber(calls);

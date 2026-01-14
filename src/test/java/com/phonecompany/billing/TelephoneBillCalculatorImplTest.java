@@ -78,6 +78,7 @@ class TelephoneBillCalculatorImplTest {
                 "420776562353,01-01-2020 10:10:00,01-01-2020 10:10:01"
         );
 
+
         assertMoneyEquals("1.00", calc.calculate(log));
     }
 

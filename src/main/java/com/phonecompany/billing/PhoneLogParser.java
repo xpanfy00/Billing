@@ -28,6 +28,7 @@ final class PhoneLogParser {
             result.add(new Call(number, start, end));
         }
 
+
         return result;
     }
 }
